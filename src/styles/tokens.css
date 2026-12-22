@@ -1,0 +1,107 @@
+/* ==========================================================================
+   FOLIOFORM — STRICT 5-COLOR DESIGN SYSTEM
+   ONLY the 5 uploaded swatch colors are used across the entire site:
+     #3D52A0 (Deep Indigo)
+     #7091E6 (Cornflower Blue)
+     #8697C4 (Muted Slate Blue)
+     #ADBBDA (Soft Mist Blue)
+     #EDE8F5 (Cloud Lavender)
+   All surfaces, borders, text opacities, shadows, charts and 3D materials
+   are derived strictly from these 5 RGB definitions.
+   ========================================================================== */
+
+:root {
+  /* Core 5 exact hex swatches */
+  --c-deep: #3D52A0;
+  --c-blue: #7091E6;
+  --c-slate: #8697C4;
+  --c-mist: #ADBBDA;
+  --c-cloud: #EDE8F5;
+
+  /* RGB channels for strict alpha layering */
+  --rgb-deep: 61, 82, 160;
+  --rgb-blue: 112, 145, 230;
+  --rgb-slate: 134, 151, 196;
+  --rgb-mist: 173, 187, 218;
+  --rgb-cloud: 237, 232, 245;
+
+  /* Semantic surfaces strictly from the 5 colors */
+  --bg-canvas: var(--c-cloud);
+  --bg-surface: rgba(var(--rgb-cloud), 0.78);
+  --bg-surface-elevated: rgba(var(--rgb-cloud), 0.94);
+  --bg-surface-muted: rgba(var(--rgb-mist), 0.24);
+  --bg-surface-accent: rgba(var(--rgb-blue), 0.14);
+  --bg-surface-deep: var(--c-deep);
+
+  /* Ink & contrast-checked typography */
+  --ink-primary: var(--c-deep);
+  --ink-secondary: rgba(var(--rgb-deep), 0.86);
+  --ink-muted: rgba(var(--rgb-deep), 0.74);
+  --ink-on-deep: var(--c-cloud);
+  --ink-on-deep-muted: rgba(var(--rgb-cloud), 0.84);
+
+  /* Borders & dividers */
+  --border-subtle: rgba(var(--rgb-deep), 0.14);
+  --border-default: rgba(var(--rgb-mist), 0.95);
+  --border-strong: rgba(var(--rgb-deep), 0.32);
+  --border-on-deep: rgba(var(--rgb-cloud), 0.22);
+
+  /* Multi-layered tactile shadows (strictly Deep Indigo tinted) */
+  --shadow-card:
+    0 1px 2px rgba(var(--rgb-deep), 0.06),
+    0 12px 28px -8px rgba(var(--rgb-deep), 0.10);
+  --shadow-card-hover:
+    0 2px 6px rgba(var(--rgb-deep), 0.08),
+    0 22px 44px -12px rgba(var(--rgb-deep), 0.18);
+  --shadow-deep:
+    0 18px 48px -12px rgba(var(--rgb-deep), 0.34);
+
+  /* Typography — max 2 font families */
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing scale (4–120px) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 40px;
+  --s-12: 48px;
+  --s-16: 64px;
+  --s-20: 80px;
+  --s-24: 96px;
+  --s-30: 120px;
+
+  /* Radii */
+  --r-chip: 12px;
+  --r-btn: 14px;
+  --r-tile: 26px;
+  --r-shell: 32px;
+  --r-pill: 999px;
+
+  /* Layout */
+  --container-max: 1280px;
+  --gutter: 48px;
+  --header-h: 76px;
+
+  /* Tactile easing curves */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@media (max-width: 1199px) {
+  :root {
+    --gutter: 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --gutter: 20px;
+    --header-h: 68px;
+    --r-tile: 22px;
+  }
+}

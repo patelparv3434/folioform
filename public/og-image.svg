@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#EDE8F5"/>
+  <rect x="700" y="210" width="140" height="420" rx="16" fill="#ADBBDA" opacity="0.72"/>
+  <rect x="858" y="120" width="140" height="510" rx="16" fill="#8697C4" opacity="0.78"/>
+  <rect x="1016" y="60" width="136" height="570" rx="16" fill="#7091E6" opacity="0.88"/>
+  <rect x="542" y="340" width="140" height="290" rx="16" fill="#3D52A0" opacity="0.92"/>
+  <rect x="72" y="72" width="44" height="44" rx="12" fill="#3D52A0"/>
+  <rect x="82" y="82" width="11" height="11" rx="3" fill="#EDE8F5"/>
+  <rect x="96" y="82" width="10" height="24" rx="3" fill="#7091E6"/>
+  <rect x="82" y="96" width="11" height="10" rx="3" fill="#ADBBDA"/>
+  <text x="132" y="103" fill="#3D52A0" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="4">FOLIOFORM</text>
+  <text x="72" y="268" fill="#3D52A0" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="-3">Your money.</text>
+  <text x="72" y="352" fill="#7091E6" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="-3">In balance.</text>
+  <text x="72" y="424" fill="#3D52A0" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" opacity="0.84">Tactile bento-grid financial workspace prototype.</text>
+  <rect x="72" y="486" width="290" height="62" rx="16" fill="#3D52A0"/>
+  <text x="217" y="526" text-anchor="middle" fill="#EDE8F5" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="600">Interactive Demo · Sample Data</text>
+</svg>
